@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    form {
+      width: 600px;
+      border: 1px solid #3e8bde;
+      padding: 10px;
+      margin: auto;
+    }
+    fieldset {
+      margin-bottom: 10px;
+      padding: 10px;
+    }
+    legend {
+      font-weight: bold;
+    }
+    label {
+      display: inline-block;
+      width: 100px;
+      margin-top: 5px;
+    }
+    input, textarea, select {
+      margin-top: 5px;
+    }
+    textarea {
+      width: 400px;
+      height: 100px;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+    <h2>Contact Us</h2>
+
+    <!-- Your message section -->
+    <fieldset>
+      <legend>Your message:</legend>
+      <label for="to">To</label>
+      <input type="text" id="to" name="to" value="Example Cafe"><br>
+
+      <label for="email">Your email</label>
+      <input type="email" id="email" name="email"><br>
+
+      <label for="message">Message</label><br>
+      <textarea id="message" name="message"></textarea><br>
+
+      <label for="file">Attach File</label>
+      <input type="file" id="file" name="file">
+    </fieldset>
+
+    <!-- How you found us section -->
+    <fieldset>
+      <legend>How you found us:</legend>
+      <label for="source">How did you hear of us</label>
+      <select id="source" name="source">
+        <option value="google">Google</option>
+        <option value="facebook">Facebook</option>
+        <option value="friend">Friend</option>
+        <option value="other">Other</option>
+      </select><br><br>
+
+      <input type="checkbox" id="newsletter" name="newsletter" checked>
+      <label for="newsletter">Ensure this box is checked if you would like to receive email updates</label>
+    </fieldset>
+
+    <input type="submit" value="Send message">
+  </form>
+
+</body>
+</html>
